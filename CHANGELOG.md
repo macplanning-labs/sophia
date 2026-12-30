@@ -2,6 +2,21 @@
 
 本プロジェクトは [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) 形式と SemVer に従います。
 
+## [0.4.1] — 2026-12-30
+
+### Security
+
+- サーバー・画面・デスクトップ版で使っている外部の部品を、既知の脆弱性を直した版に更新した。v0.4.0 以前をお使いの方は、更新を推奨する
+
+### Notes
+
+- 機能の追加と、データベースの変更はない
+
+### 更新の手順
+
+1. データベースのバックアップを取る(`docker compose exec db pg_dump -U sophia sophia > backup.sql`)
+2. `git pull` のあと、`docker compose up -d --build` を実行する
+
 ## [0.4.0] — 2026-10-25
 
 ### Added
