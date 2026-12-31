@@ -2,7 +2,7 @@
 
 本プロジェクトは [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) 形式と SemVer に従います。
 
-## [0.4.1] — 2026-12-30
+## [0.4.1] — 2026-12-31
 
 ### Security
 
