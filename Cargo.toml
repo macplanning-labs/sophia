@@ -121,7 +121,7 @@ notify-gchat = { path = "crates/notify-gchat" }
 cf-access-jwt = { path = "crates/cf-access-jwt" }
 
 # Excel解析（稼働報告書自動読取り — EDI_MP excel_parser.py 移植）
-calamine = "0.37"
+calamine = "0.39"
 
 # 正規表現
 regex = "1"

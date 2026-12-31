@@ -34,7 +34,7 @@ COPY migrations ./migrations
 COPY static ./static
 COPY fonts ./fonts
 COPY scripts/pdf ./scripts/pdf
-COPY askama.toml ./
+COPY askama.toml integrations.toml ./
 
 # sqlx は実行時クエリのみのためビルド時 DB 不要
 RUN --mount=type=cache,target=/app/target,sharing=locked \

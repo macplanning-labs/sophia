@@ -40,6 +40,8 @@ ROUTES=(
   "employees:EmployeeDetailPage"
   "client-contracts:ClientContractDetailPage"
   "projects:ProjectDetailPage"
+  "members:MemberDetailPage"
+  "parties:PartyDetailPage"
   "upload/mobile:MobileUploadPage:token"
   "token:TokenPage:uuid"
   "invite:InvitePage:uuid"
